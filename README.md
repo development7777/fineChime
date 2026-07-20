@@ -14,3 +14,7 @@ fineChime は、細かい設定が可能なオープンソースのチャイム�
 - android_alarm_manager_plus
 - soundpool
 - flutter_native_splash
+
+## Licence
+
+このプロジェクトは MIT Licence でライセンスされています。詳細は [LICENSE](./LICENSE) をご覧ください。
